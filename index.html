@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bus Booking App">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <title>Bus Booking-home</title>
+    <style>
+        .overlay-text{
+            position: absolute;
+            top: 40%;
+            left: 50%;
+            transform: translate(-50%,-50%);
+        }
+        .hero{
+            font-size: 3rem; 
+            font-weight: bold; 
+            margin-bottom: 10px; 
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+        }
+        .ride{
+            font-size: 1.5rem; 
+            font-weight: 300; 
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+    </style>
+
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+        <div class="container">
+           <a class="navbar-brand fw-bold" href="#">Booking My Ticket</a>
+          
+            <ul class="navbar-nav mx-auto custom-nav">
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#about">About</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#service">Service</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">Contact</a>
+                </li>
+                </ul>
+                <ul class="navbar-nav ms-auto align-item-center right-menu">
+                <li class="nav-item me-2">
+                    <a class="btn-login" href="#login">login</a>
+                </li>
+                <li class="nav-item">
+                    <a class="btn-signup" href="#signup">Sign Up</a>
+                </li>
+                </ul>
+           </div>
+        </div>
+    </nav>
+    <section class="hero-section d-flex justify-content-center align-item-center text-white">
+        <div class="overlay-text">
+            <h1 class="hero">
+              "Travel Beyond Limits"
+            </h1>
+            <hr style="width: 100%; border: 0.5px solid black; margin: 10px auto;" />
+            <p class="ride">
+              Fast booking, comfortable rides, and affordable fares-all in one place.
+            </p>
+        </div>
+        <a href="signup.html" class="btn btn-primary btn-lg">Get Started.</a>
+    
+        </div>
+    </section>
+    <div class="container my-5">
+        <div class="search-form p-4 shadow">
+            <h2 class="text-center mb-4">Search for Bus</h2>
+            <form action="search_result.html">
+                <div class="row">
+                    <div class="col-md-6">
+                        <label for="form" class="form-lable">From</label>
+                        <input type="text" id="form" class="form-control" placeholder="Enter starting location" name="form">
+                    </div>
+                     <div class="col-md-6">
+                        <label for="form" class="form-lable">to</label>
+                        <input type="text" id="form" class="form-control" placeholder="Enter destination" name="to">
+                    </div>
+                </div>
+                <div class="row mt-3">
+                    <div class="col-md-6">
+                        <label for="date" class="form-label">Date of Travel</label>
+                       <input type="date" id="date" class="form-control" name="date" />
+                    </div>
+                    <div class="row mt-3">
+                        <label for="passengers" class="form-label">Number of passengers</label>
+                        <input type="number" class="form-control" id="number" placeholder="Enter numbr of passengers" min="1" required>
+                            
+                    </div>
+                </div>
+                 <div class="text-center mt-4">
+            <button type="submit" class="btn btn-success btn-lg">Search</button>
+          </div>
+            </form>
+        </div> 
+    </div>
+    <div id="about">
+    <div class="container mt-5 trending-offers">
+      <h2 class="text-center">Trending Offers</h2>
+          <div class="carousel-item active">
+            <div class="row">
+              <div class="col-md-4">
+                <div class="card">
+                  <img
+                    src="images1.avif"
+                    class="card-img-top"
+                    alt="Offer 1"
+                  />
+                  <div class="card-body">
+                    <p class="card-text">Flat 50% Off on First Booking</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="card">
+                  <img
+                    src="images4.avif"
+                    class="card-img-top"
+                    alt="Offer 2"/>
+                  <div class="card-body">
+                    <p class="card-text">Get 20% Off on Luxury Bus Rides</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="card">
+                  <img
+                    src="images3.avif"
+                    class="card-img-top"
+                    alt="Offer 3"/>
+                  <div class="card-body">
+                    <p class="card-text">Enjoy Free Wi-Fi on Select Routes</p>
+                  </div>
+                </div>
+              </div>
+
+          <div class="col-md-4">
+                <div class="card">
+                    <img src="images5.jfif" alt="">
+                  <div class="card-body">
+                    <p class="card-text">Special Discounts for Student</p>
+                  </div>
+                </div>
+              </div>
+
+                <div class="col-md-4">
+                <div class="card">
+                    <img src="images6.jfif" alt="">
+                  <div class="card-body">
+                    <p class="card-text">Flat 30% Off on Group Bookings</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="card">
+                    <img src="images7.jpg" alt="">
+                  <div class="card-body">
+                    <p class="card-text">Free Snacks on Select Routes</p>
+                  </div>
+                </div>
+              </div>
+              </div>
+    
+      <section class="container mt-5" id="service"></section>
+       <h2 class="text-center mb-4">Our Service</h2>  
+       <div class="row text-center">
+        <div class="col-md-4 mb-4">
+          <div class="card shadow p-3">
+            <h4>Easy Bus Booking</h4>
+            <p>Book Your bus tickets quickly with a simple and easy process.</p>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card shadow p-3">
+              <h4>Seat Selection</h4>
+                <p>Choose your preferred seat before confirming your booking.</p>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card shadow p-3">
+                <h4>Secure Payment</h4>
+                  <p>Pay safely using UPI, Debit Card, Credit Card or Net Banking.</p>
+            </div>
+        </div>
+        <div class="col-md-4 mb-4">
+           <div class="card shadow p-3">
+              <h4>Easy Cancellation</h4>
+              <p>Cancel or reschedule your ticket easily.</p>
+      </div>
+    </div>
+    <div class="col-md-4 mb-4">
+           <div class="card shadow p-3">
+              <h4>24/7 Support</h4>
+              <p>Our support team is available anytime for help.</p>
+
+
+      </div>
+    </div>
+  </div>   
+  <section class="container my-5" id="contact">
+    <h2 class="text-center mb-4">Contact Us</h2>
+    <div class="row">
+      <div class="col-md-5">
+      <form action="home" class="p-4 shadow rounded d-felx">
+      <div class="mb-4">
+           <label for="form-label">Name</label>
+           <input type="text" class="form-control" placeholder="Enter your full name" required>
+      </div>
+      <div class="mb-4">
+          <label for="email">Email</label>
+          <input type="email" class="form-control" placeholder="Enter your vailed email" required>
+      </div>
+      <div class="mb-4" >
+          <label for="text">Message</label>
+          <textarea class="form-control" rows="4"></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary">Send Message</button>
+      </form>
+    </div>
+    <div class="col-md-6">
+      <iframe
+       src="https://www.google.com/maps?q=Coimbatore&output=embed"
+       width="100%" 
+       height="350" 
+       style="border: 0;">
+
+      </iframe>
+
+    </div>
+
+  </section>
+<section id="login" class="container mt-5 mb-5">
+        <h3 class="text-center mb-3">Login Form</h3>
+     <div class="container">
+                <div class="row justify-content-center">
+                  <div class="col-md-6 col-lg-5 mb-4">
+                    <div class="p-4 bg-light rounded shadow">
+                        <h3 class="text-center mb-3">Login</h3>
+                         <form class="text-start">
+                        <div class="mb-3">
+                            <label for="login-email" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="login-email" placeholder="Enter your email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="login-password" class="form-label">Password</label>
+                            <input type="password" class="form-control" id="login-password" placeholder="Enter your password" required>
+                        </div>
+                        <div class="mb-3 text-end">
+                            <a href="#" class="small">Forgot password?</a>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Login</button>
+                    </form>
+                </div>
+                  </div>
+                </section>
+                <section id="signup">
+                  <h3 class="text-center mb-4">Sign up the Booking ticket Form.</h3>
+                   <div class="row justify-content-center">
+                  <div class="col-md-6 col-lg-5 mb-4">
+            <div class="p-4 bg-light rounded shadow">
+                <h3 class="text-center mb-3">Sign Up</h3>
+                <form>
+                    <div class="mb-3">
+                        <label for="signup-email" class="form-label">Email</label>
+                        <input type="email" class="form-control" id="signup-email" placeholder="Enter email" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="signup-password" class="form-label">Password</label>
+                        <input type="password" class="form-control" id="signup-password" placeholder="Enter password" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="signup-confirm-password" class="form-label">Confirm Password</label>
+                        <input type="password" class="form-control" id="signup-confirm-password" placeholder="Confirm password" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">Sign Up</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+                </section>
+               
+  
+          
+              
+          
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
