@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bus Booking App">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Bus Booking-App</title>
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top shadow">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">Booking My Ticket</a>
+        
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav mx-auto">
+                <li class="nav-item">
+                    <a class="nav-link active" href="index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="services.html">Service</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="booking.html">Book Ticket</a>
+                </li>
+            </ul>
+            
+            <ul class="navbar-nav ms-auto align-items-center">
+                 <li class="nav-item me-2">
+                     <a class="btn-login" href="signlog.html">Login</a>
+                 </li>
+                 <li class="nav-item">
+                     <a class="btn-signup" href="signlog.html">Sign Up</a>
+                 </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+        <section class="container py-5">
+        <div class="container my-5">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="card shadow border-0 p-4">
+                        <h1 class="text-center mb-4 text-primary">Bus Ticket Booking</h1>
+                        <form id="bookingForm">
+                            
+                            <h4 class="mb-3 border-bottom pb-2">Journey Details</h4>
+                            <div class="row g-3 mb-4">
+                                <div class="col-md-6">
+                                    <label class="form  -label">From City</label>
+                                    <input type="text" class="form-control" id="formcity" placeholder="Enter Your city" required>
+                                    <span class="error" id="form-error"></span>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">To City</label>
+                                    <input type="text" class="form-control" id="tocity" placeholder="Enter Your destination" required>
+                                    <span class="error" id="to-error"></span>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">Travel Date</label>
+                                    <input type="date" class="form-control" id="date" required>
+                                    <span class="error" id="date-error"></span>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">Boarding Point</label>
+                                    <input type="text" id="boarding" class="form-control" placeholder="Boarding location" required>
+                                    <span class="error" id="boarding-error"></span>
+                                </div>
+                            </div>
+
+                            <h4 class="mb-3 border-bottom pb-2">Passenger Details</h4>
+                            <div class="row g-3 mb-4">
+                                <div class="col-md-6">
+                                    <label class="form-label">Name</label>
+                                    <input type="text" class="form-control" id="name" placeholder="Enter Passenger Name" required>
+                                    <span class="error" id="name-error"></span>
+                                </div>
+                                <div class="col-md-3">
+                                    <label class="form-label">Age</label>
+                                    <input type="number" class="form-control" id="age" required>
+                                    <span class="error" id="age-error"></span>
+                                </div>
+                                <div class="col-md-3">
+                                    <label class="form-label">Gender</label>
+                                    <select id="gender" class="form-select">
+                                        <option>Male</option>
+                                        <option>Female</option>
+                                        <option>Other</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">Mobile Number</label>
+                                    <input type="tel" class="form-control" id="phone" required>
+                                    <span class="error" id="Mobile-error"></span>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">Email Id</label>
+                                    <input type="email" class="form-control" id="email" placeholder="enter registered email" required>
+                                    <span class="error" id="email-error"></span>
+                                </div>
+                            </div>
+
+                            <h4 class="mb-3 border-bottom pb-2">Seat Selection</h4>
+                            <div class="bus text-center mb-3">
+                                <div class="seat-row">
+                                    <div class="seat" data-seat="A1">A1</div>
+                                    <div class="seat" data-seat="A2">A2</div>
+                                    <div class="gap"></div>
+                                    <div class="seat" data-seat="B1">A3</div>
+                                    <div class="seat" data-seat="B2">A4</div>
+                                </div>
+                                <div class="seat-row">
+                                    <div class="seat" data-seat="B1">B1</div>
+                                    <div class="seat" data-seat="B2">B2</div>
+                                    <div class="gap"></div>
+                                    <div class="seat" data-seat="B3">B3</div>
+                                    <div class="seat" data-seat="B4">B4</div>
+                                </div>
+                                <div class="seat-row">
+                                    <div class="seat" data-seat="C1">C1</div>
+                                    <div class="seat" data-seat="C2">C2</div>
+                                    <div class="gap"></div>
+                                    <div class="seat" data-seat="C3">C3</div>
+                                    <div class="seat" data-seat="C4">C4</div>
+                                </div>
+                            </div>
+                            <p class="text-center fw-bold">Selected Seat: <span id="selectedSeat" class="text-success">None</span></p>
+                            <span class="error d-block text-center mb-3" id="seat-error"></span>
+
+                            <div class="bg-light p-3 rounded mb-4">
+                                <h5 class="mb-2">Payment Summary</h5>
+                                <div class="d-flex justify-content-between">
+                                    <span>Price per Seat:</span>
+                                    <span class="fw-bold">₹ 750</span>
+                                </div>
+                                <div class="d-flex justify-content-between">
+                                   <span>Total Price:</span>
+                                   <span class="fw-bold" id="totalPrice">₹ 0</span>
+                                 </div>
+                            </div>
+
+                            <div class="d-grid gap-2 d-md-flex justify-content-md-center">
+                                <button class="btn btn-success btn-lg px-5" type="submit">Confirm Booking</button>
+                                <button class="btn btn-outline-secondary btn-lg px-5" type="reset">Cancel</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+</section>
+
+
+    <footer class="bg-primary text-white text-center py-4">
+        <div class="container">
+            <p class="mb-2 fw-semibold">© 2026 Booking My Ticket. All Rights Reserved.</p>
+            <div class="small">
+                <a href="#" class="text-white me-3 text-decoration-none">Privacy Policy</a>
+                <a href="#" class="text-white me-3 text-decoration-none">Terms of Service</a>
+                <a href="#" class="text-white text-decoration-none">Follow Us</a>
+            </div>
+        </div>
+    </footer>
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
